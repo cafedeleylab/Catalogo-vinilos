@@ -2191,6 +2191,30 @@
     "note": "Edición de vinilo verde de 2025; álbum original de 1969."
   },
   {
+    "artist": "The Beatles",
+    "album": "Yellow Submarine",
+    "year": "1969",
+    "genre": "Soundtrack",
+    "cover": "the-beatles--yellow-submarine.jpg",
+    "tracks": [
+      "Yellow Submarine",
+      "Only A Northern Song",
+      "All Together Now",
+      "Hey Bulldog",
+      "It's All Too Much",
+      "All You Need Is Love",
+      "Pepperland",
+      "Sea Of Time",
+      "Sea Of Holes",
+      "Sea Of Monsters",
+      "March Of The Meanies",
+      "Pepperland Laid Waste",
+      "Yellow Submarine In Pepperland"
+    ],
+    "found": true,
+    "note": "LP negro con la banda sonora original; no es Yellow Submarine Songtrack."
+  },
+  {
     "artist": "The Cranberries",
     "album": "Stars: The Best of the Cranberries 1992-2002",
     "year": "2002",
