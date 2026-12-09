@@ -1674,6 +1674,29 @@
     "note": "Edición/mercancía de banda, no está en catálogos digitales."
   },
   {
+    "artist": "Natalia Lafourcade",
+    "album": "Hasta la Raíz (vinilo amarillo)",
+    "year": "2015",
+    "genre": "Pop Latino",
+    "cover": "natalia-lafourcade--hasta-la-raiz-yellow-vinyl.jpg",
+    "tracks": [
+      "Hasta la Raíz",
+      "Mi Lugar Favorito",
+      "Antes de Huir",
+      "Ya No Te Puedo Querer",
+      "Para Qué Sufrir",
+      "Nunca Es Suficiente",
+      "Palomas Blancas",
+      "Te Quiero Ver",
+      "Vámonos Negrito",
+      "Lo Que Construimos",
+      "Estoy Lista",
+      "No Más Llorar"
+    ],
+    "found": true,
+    "note": "Edición en vinilo amarillo opaco; 12 canciones, sin los tres extras digitales."
+  },
+  {
     "artist": "Pussycat Dolls",
     "album": "PCD",
     "year": "2005",
